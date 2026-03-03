@@ -1,0 +1,9 @@
+account_id,company_name,csm_owner,contract_value,contract_start,renewal_date,industry,tier,seats_purchased,seats_active,logins_last_30d,support_tickets_open,support_tickets_resolved,nps_score,last_qbr_date,onboarding_complete,integrations_live,health_score
+A001,Meridian Financial,JP Pacheco,85000,2023-03-01,2026-03-01,Financial Services,Enterprise,150,142,1820,2,18,72,2025-12-10,true,4,88
+A002,Cascade Logistics,JP Pacheco,42000,2024-01-15,2026-01-15,Transportation,Mid-Market,60,31,210,7,12,38,2025-10-05,true,1,41
+A003,Vertex Health Systems,JP Pacheco,120000,2022-06-01,2026-06-01,Healthcare,Enterprise,300,287,4100,1,22,81,2026-01-20,true,6,92
+A004,Bluerock Manufacturing,JP Pacheco,38000,2024-05-01,2026-05-01,Manufacturing,Mid-Market,75,18,95,12,8,29,2025-08-15,false,0,22
+A005,Apex Consulting Group,JP Pacheco,55000,2023-09-01,2025-09-01,Professional Services,Mid-Market,90,78,980,3,15,68,2025-11-30,true,3,74
+A006,NovaTech Solutions,JP Pacheco,95000,2023-01-01,2026-01-01,SaaS/Technology,Enterprise,200,195,3200,0,8,91,2026-02-01,true,7,96
+A007,Clearwater Municipal,JP Pacheco,28000,2024-02-01,2026-02-01,Government,SMB,40,12,45,9,5,42,2025-07-10,false,0,18
+A008,Pinnacle Retail Group,JP Pacheco,67000,2023-11-01,2025-11-01,Retail,Mid-Market,120,105,1450,4,19,75,2025-12-15,true,3,79
