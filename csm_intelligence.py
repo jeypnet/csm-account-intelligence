@@ -18,6 +18,7 @@ Usage:
 import argparse
 import logging
 import os
+from pathlib import Path
 from churn_scorer import load_accounts
 from qbr_generator import generate_qbr_brief, _fallback_qbr
 from account_health_report import generate_health_report
@@ -25,7 +26,7 @@ from account_health_report import generate_health_report
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 log = logging.getLogger("csm_intelligence")
 
-DEFAULT_CSV = "sample_data/accounts.csv"
+DEFAULT_CSV = str(Path(__file__).with_name("accounts.csv"))
 OPENAI_KEY  = os.getenv("OPENAI_API_KEY", "")
 
 
