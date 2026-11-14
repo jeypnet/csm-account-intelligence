@@ -1,5 +1,7 @@
 # Customer account intelligence
 
+![Customer Account Intelligence: account health and churn-risk scoring, AI-written QBR briefs and customer-facing reports](docs/cover.png)
+
 **Customer operations / SaaS · Demonstration with synthetic data · AI-assisted portfolio project**
 
 Turn account signals into a prioritized risk dashboard, a Quarterly Business Review (QBR) brief, and a customer-facing PDF. This project shows how I connect customer-success workflows with automation and optional LLM assistance.
